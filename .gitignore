@@ -1,3 +1,7 @@
 /node_modules
 /dist
 /*.jpeg
+
+# Reports de teste (arquivos grandes)
+/reports/*.json
+reports/load-test-*.json
