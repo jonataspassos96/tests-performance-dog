@@ -4,7 +4,6 @@ module.exports = {
     mode: 'production',
     entry: {
         'load-test': './src/tests/load-test.ts',
-        'smoke-test': './src/tests/smoke-test.ts',
         'spike-test': './src/tests/spike-test.ts',
     },
     output: {
